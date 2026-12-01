@@ -7,7 +7,7 @@ A visual, hands-on backend engineering curriculum. Learn how a request moves thr
 ## Learning path at a glance
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[HTTP foundations] --> B[Routing]
     B --> C[Serialization]
     C --> D[Authentication & authorization]
@@ -115,6 +115,16 @@ flowchart TD
 - [`backend-mastery-roadmap.html`](backend-mastery-roadmap.html) — interactive planner with adjustable study hours, projected timeline, project cards, and study tips.
 - `chapter N/` — chapter learning materials (folder capitalization and spacing follow the repository's existing names).
 - Animated labs are standalone HTML files; PDF notes and diagrams are linked in the chapter tables above.
+
+## Open the learning material locally
+
+~~~sh
+git clone https://github.com/Anant23452/Backend-From-1st-Principle-.git
+cd Backend-From-1st-Principle-
+python -m http.server 8000
+~~~
+
+Open http://localhost:8000/backend-mastery-roadmap.html, then browse the linked labs. A static HTTP server is enough; this repository contains learning materials rather than one deployable backend service.
 
 ## Notes
 
